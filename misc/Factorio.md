@@ -1,5 +1,10 @@
 # Factorio
 
+## To do
+
+- Incorporate beacons into all blueprints that use off-world buildings
+
+
 ## General
 
 - Efficiency modules help a ton with pollution
@@ -14,7 +19,7 @@
 
 ## Nauvis
 
-### Starter bus
+### Starter bus (deprecated)
 
 - Group 1
   - 4 iron
@@ -34,6 +39,27 @@
   - 1 light oil
   - 1 water
 
+
+### Factorio (next attempt)
+
+- Group 1
+  - 2 iron
+  - 2 copper
+- Group 2
+  - 1 green
+  - 1 steel
+  - 1 plastic
+  - 1 red
+- Group 3
+  - 1 coal
+  - 1 stone
+- Group 5
+  - 1 petrol
+  - 1 lube
+  - 1 light oil
+  - 1 water
+
+
 ### Build order
 
 - Rush
@@ -44,12 +70,13 @@
 
 ### Notes
 
-- Iron is more important early, copper becomes more important later. So start with 2 iron, 1 copper, 1 steel smelting.
+- Iron is more important early. Start with 2 iron, 1 copper, 1 steel smelting.
 - Belt logistics until you have advanced logistics chests
 - Secure choke points and clear nests within so that you don't end up playing wack-a-mole
 - Make an early basic science platform and just float it out there to get science
 - Make a temporary minimal belt mall (what to include), then a robot mall
 - Don't bother with anything besides yellow inserters/belts until your belt is saturated. Downgrade/upgrade books together to help with the above.
+
 
 ## Vulcanus
 
