@@ -44,6 +44,7 @@
 
 ### The rest
 
-1. In 3-quart saucepan, cook beef, onion and garlic over medium-high heat about 8 minutes, stirring occasionally, until beef is brown; drain.
-2. Stir in remaining ingredients except beans. Heat to boiling. Reduce heat to low; simmer 1 hour, stirring occasionally.
-3. Stir in beans. Simmer about 20 minutes, stirring occasionally, until desired thickness.
+1. In a 3-quart saucepan, brown the beef over medium-high heat by itself (so it browns instead of steaming). Remove the beef with a slotted spoon, leaving the fat in the pan.
+2. Fry the onions in the beef fat over medium-high heat until softened, about 5 minutes. Add the garlic and cook about 1 minute until fragrant.
+3. Return the beef to the pan and stir in remaining ingredients except beans. Heat to boiling. Reduce heat to low; simmer 1 hour, stirring occasionally.
+4. Stir in beans. Simmer about 20 minutes, stirring occasionally, until desired thickness.

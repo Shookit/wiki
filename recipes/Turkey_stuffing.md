@@ -14,4 +14,4 @@
 
 1. Dissolve bouillon cubes in cup of hot water
 2. Pour over croutons, mix well
-3. Add rest of ingredients, stuff in turkey
+3. Add rest of ingredients, cook in 8x8 baking dish uncovered (not inside turkey)
