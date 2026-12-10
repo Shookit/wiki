@@ -34,6 +34,7 @@
 - [Dejibulgogi (sweet, from Chang)](Dejibulgogi_sweet_chang.md)
 - [Dejibulgogi (spicy, from Chang)](Dejibulgogi_spicy_chang.md)
 - [Dejibulgogi (spicy, from online)](Dejibulgogi.md)
+- [Mapo ragù](Mapo_ragu.md)
 - [Schnitzel](Schnitzel.md)
 - [Smoked pulled pork](Pulled_pork.md)
 - [Smoked ribs](Smoked_ribs.md)
@@ -43,6 +44,7 @@
 
 - [Crab cakes](Crab_cakes.md)
 - [Roasted shrimp and orzo](Roasted_Shrimp_and_Orzo.md)
+- [Shrimp ceviche](Shrimp_ceviche.md)
 - [Zesty lime shrimp and avocado salad](Zesty_lime_shrimp.md)
 
 ## Veggies
@@ -54,6 +56,7 @@
 - [Falafel](Falafel.md)
 - [Grandma's red cabbage](Grandmas_red_cabbage.md)
 - [Green bean casserole](Green_bean_casserole.md)
+- [Roasted cabbage and beans with parmesan cream](Roasted_cabbage_and_beans_with_parmesan_cream.md)
 - [Sambar](Sambar.md)
 - [Wrightwood salad](Wrightwood_salad.md)
 
