@@ -55,6 +55,14 @@
 - [Mulled wine](Mulled_wine.md)
 - [Sangria](Sangria.md)
 
+## Vermouth
+
+- [Argentine-style vermouth rosso (Malbec)](Vermouth_argentine_style_rosso.md)
+- [Cola-style vermouth rosso](Vermouth_cola_style_rosso.md)
+- [Dolin-style dry vermouth](Vermouth_dolin_style_dry.md)
+- [Lunfa-style vermouth rojo](Vermouth_lunfa_style_rojo.md)
+- [Vermouth di Torino](Vermouth_di_torino.md)
+
 ## Beer
 
 - [Spaghett](Spaghett.md)
