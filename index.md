@@ -1,7 +1,5 @@
 ## [Recipes](recipes/index.md)
 
-## [Cocktails](cocktails/index.md)
-
 ## Tech
 
 - [Factorio](misc/Factorio.md)
